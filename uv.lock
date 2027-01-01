@@ -863,11 +863,11 @@ wheels = [
 
 [[package]]
 name = "py-xid"
-version = "1.0.0"
+version = "2.0.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/1b/3c/17dfdf554ba119b313f1da475f46be2f4e85a1aa137e36e019fd831d2a4a/py-xid-1.0.0.tar.gz", hash = "sha256:82e5bbdab92d104fcc2bcb95a169ecaf126e72f838f0da6900efd9a1323ed05f", size = 5181, upload-time = "2023-10-05T23:32:06.381Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1f/5b/05c1ce3f53cf0658fa716eb0bc9cdb739b6f45f82802688d90037571eb68/py_xid-2.0.0.tar.gz", hash = "sha256:b5e4aefa93bb1514e5fa633fd841d13da25a754da9e05e1ea7c818eb834e2896", size = 57254, upload-time = "2026-12-24T02:59:08.928Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/21/8e/113870495d82c4f190bf9b994b4895beee7abe507a68ceef0b3420004fef/py_xid-1.0.0-py3-none-any.whl", hash = "sha256:759375239460ff9bebbf277fb469b2147236049268295a3708280818b806476b", size = 4531, upload-time = "2023-10-05T23:32:05.076Z" },
+    { url = "https://files.pythonhosted.org/packages/cd/e3/a6c68c4440913c8dfe5ec4760bb7abcce47da0acfe4793abbba154593f7e/py_xid-2.0.0-py3-none-any.whl", hash = "sha256:9f09db612a9d43accaf8e5e382bb9df0d56c3304cb07c438709ba508e54fbe1b", size = 4550, upload-time = "2026-12-24T02:59:08.16Z" },
 ]
 
 [[package]]
